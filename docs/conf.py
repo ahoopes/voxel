@@ -12,7 +12,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parents[1]))
 project = 'Voxel'
 copyright = 'Andrew Hoopes'
 html_title = 'Voxel'
-html_baseurl = 'https://voxel.voxpack.io/'
+html_baseurl = 'https://voxel.voxlab.bio/'
 
 extensions = [
     'sphinx.ext.autodoc',
